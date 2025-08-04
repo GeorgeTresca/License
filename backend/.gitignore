@@ -1,0 +1,36 @@
+# Ignore virtual environment
+.venv/
+
+# IDE settings
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+
+# RL-related data files
+RL/tables/
+*.pkl
+*.jpg
+*.jpeg
+*.csv
+
+RL/scripts/*.pkl
+
+
+
+static/post_pictures/
+static/profile_pictures/
+static/recipe_images/
+
+
+
+# Logs (optional)
+*.log

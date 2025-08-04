@@ -1,0 +1,74 @@
+.ai-recommendations-page {
+    --ion-background-color: #f5f5f5;
+}
+
+.navbar {
+    --background: #002147 !important;
+    --color: #f3c677;
+    --min-height: 80px;
+    --padding-top: 0;
+    --padding-bottom: 0;
+}
+
+.mealsync-title {
+    font-weight: bold;
+    color: #f3c677;
+    font-size: 2.5rem;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-start;
+    padding-left: 20px;
+    padding-top: 22px;
+}
+
+.segment-container {
+    padding: 16px;
+    background-color: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+ion-segment {
+    --background: #f5f5f5;
+}
+
+ion-segment-button {
+    --color: #002147;
+    --color-checked: #002147;
+    --background-checked: #f3c677;
+    --indicator-color: #f3c677;
+    font-weight: bold;
+}
+
+.recommendations-container {
+    padding: 16px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .recommendations-container {
+        padding: 8px;
+    }
+}
+
+.nav-buttons {
+    display: flex;
+    justify-content: center;
+    background-color: #002147;
+    padding: 10px 0;
+}
+
+.nav-buttons ion-button {
+    margin: 0 5px;
+    background-color: #f3c677;
+    color: #002147;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    height: 42px;
+    --padding-top: 5px;
+    --padding-bottom: 5px;
+    --padding-start: 10px;
+    --padding-end: 10px;
+}

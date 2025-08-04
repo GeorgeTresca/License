@@ -1,0 +1,61 @@
+.friends-list-page {
+    --background: #f5f5f7;
+}
+
+.friends-list-page ion-toolbar {
+    --background: #002147 !important;
+    --color: #f3c677;
+}
+
+.page-title {
+    color: #f3c677;
+    font-weight: bold;
+    text-align: center;
+}
+
+.friends-searchbar {
+    --background: #ffffff;
+    --color: #002147;
+    --placeholder-color: #666;
+    --icon-color: #002147;
+    --clear-button-color: #002147;
+    margin-bottom: 15px;
+    border-radius: 10px;
+    --box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.friends-container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.friend-card {
+    margin-bottom: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.friend-item {
+    --background: transparent;
+    --padding-start: 0;
+    --inner-padding-end: 0;
+}
+
+.friend-avatar {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #f3c677;
+}
+
+.friend-item ion-label {
+    cursor: pointer;
+}
+
+.no-friends {
+    text-align: center;
+    color: #666;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}

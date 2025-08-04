@@ -1,0 +1,74 @@
+.generate-meals-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.selection-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.selection-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    font-weight: bold;
+    color: #002147;
+}
+
+.custom-select {
+    --placeholder-color: #002147;
+    --placeholder-opacity: 0.7;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 8px;
+}
+
+.recommendation-results {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.recommendation-header-card {
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px;
+    gap: 16px;
+}
+
+.profile-description {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.description-text {
+    display: flex;
+    align-items: center;
+    color: #002147;
+    opacity: 0.8;
+    margin: 0;
+    padding: 8px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    border-left: 3px solid #f3c677;
+}
